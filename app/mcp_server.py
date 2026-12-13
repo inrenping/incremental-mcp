@@ -8,6 +8,7 @@ from app.tools import (
     data_tools,
     heart_rate_tools,
     hello_tools,
+    hrv_tools,
     sleep_tools,
 )
 
@@ -49,6 +50,8 @@ mcp.tool()(heart_rate_tools.get_daily_heart_rate)
 mcp.tool()(hello_tools.say_hello)
 mcp.tool()(sleep_tools.get_sleep_history)
 mcp.tool()(sleep_tools.get_daily_sleep)
+mcp.tool()(hrv_tools.get_hrv_history)
+mcp.tool()(hrv_tools.get_daily_hrv)
 
 
 @mcp.custom_route("/health", methods=["GET"])
